@@ -1,0 +1,22 @@
+/*
+ * frontend/css/responsive.css
+ * Responsive rules for different screen sizes
+ */
+@media (max-width:1024px){
+  .features-grid{grid-template-columns:repeat(2,1fr)}
+  .courses-grid{grid-template-columns:repeat(2,1fr)}
+  .about-container{flex-direction:column}
+}
+@media (max-width:768px){
+  .navbar-menu{display:none}
+  .navbar-toggle{display:flex}
+  .hero{flex-direction:column;gap:18px;text-align:center}
+  .features-grid{grid-template-columns:1fr}
+  .courses-grid{grid-template-columns:1fr}
+  .navbar-actions{display:none}
+  .contact-container{flex-direction:column}
+}
+@media (max-width:420px){
+  .hero-title{font-size:22px}
+  .navbar-container{padding:10px}
+}
